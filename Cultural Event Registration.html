@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<!-- saved from url=(0042)http://127.0.0.1:5500/index.html?#register -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cultural Event Registration</title>
+    <link rel="stylesheet" href="./Cultural Event Registration_files/style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+     <header>
+        <nav class="navbar">
+
+            <h2>Cultural Fest 2026</h2>
+
+            <u1>
+                <li><a href="http://127.0.0.1:5500/index.html?#home">Home</a></li>
+                <li><a href="http://127.0.0.1:5500/index.html?#about">About</a></li> 
+                <li><a href="http://127.0.0.1:5500/index.html?#events">Events</a></li>
+                <li><a href="http://127.0.0.1:5500/index.html?#register">Register</a></li>
+                <li><a href="http://127.0.0.1:5500/index.html?#contact">Contact</a></li>
+            </u1>    
+                
+            
+        </nav>
+     </header>
+     
+     <!-- Home section -->
+
+     <section id="home" class="home">
+
+        <h1>Annual Cultural Event 2026</h1>
+
+        <p>Show Your Talent and Win Exciting Prizes</p>
+
+        <a href="http://127.0.0.1:5500/index.html?#register">
+            <button>Register now</button>
+        </a>
+     </section>
+
+     <!-- About -->
+
+     <section id="about">
+
+        <h2>About Event</h2>
+
+        <p>
+            Welcome to our Annual Cultural Fest. This event gives students an opportunity to showcase their talents in Dance, Singing, Drama and Fashion Show. Join us and make unforgettable memories.
+        </p>
+
+     </section>
+
+     <!-- Events -->
+
+     <section id="events">
+
+        <h2>Our Events</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>💃 Dance</h3>
+                <p>Solo and Group Dance Competition</p>
+            </div>
+
+            <div class="card">
+                <h3>🎤 singing</h3>
+                <p>Solo singing Competition</p>
+            </div>
+
+            <div class="card">
+                <h3>🎭 Drama</h3>
+                <p>Show you acting skills.</p>
+            </div>
+
+            <div class="card">
+                <h3>👗 Fashion Show</h3>
+                <p>Walk the ramp with confidence.</p>
+            </div>
+
+
+        </div>
+
+     </section>
+
+     <!-- Registration -->
+
+     <section id="register">
+        
+        <h2>Registration Form</h2>
+
+        <form onsubmit="showMessage(event)">
+
+            <label>Full Name</label><br>
+            <input type="text" required=""><br><br>
+
+            <label>Email</label><br>
+            <input type="tel" required=""><br><br>
+
+            <label>Select Event</label><br>
+
+            <select required="">
+
+                <option value="">Choose Event</option>
+                <option>Dancce</option>
+                <option>Singing</option>
+                <option>Drama</option>
+                <option>Fashion Show</option>
+
+            </select>
+
+            <br><br>
+
+            <button type="submit">Register</button>
+
+
+        </form>
+
+     </section>
+
+     <!-- Contact -->
+
+     <section id="Contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Email : culturalevent@gmail.com</p>
+
+        <p>Phone : +91 8862026292</p>
+
+        <p>Venue : Collage Auditorium</p>
+
+     </section>
+
+     <!-- Footer -->
+
+     <footer>
+
+        <p>© 2026 Cultural Event Registration | Designed by Your Name</p>
+
+     </footer>
+
+     <script src="./Cultural Event Registration_files/script.js.download"></script>
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
